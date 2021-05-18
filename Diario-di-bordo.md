@@ -1,0 +1,5 @@
+**# Diario per tenere traccia di cosa abbiamo fatto giorno per giorno, utile per quando faremo la relazione per non scordare niente**
+
+**## 17/05/2021** : Analisi attiva dei requisiti ed inizio stesura del diagramma ER. Nel pomeriggio abbiamo frequentato la lezione di Basi di dati. Abbiamo deciso di non frequentare, più tempo così per il progetto. Ho giocato per la prima volta alla play 5
+
+**## 18/05/2021** : Terminazione del diagramma ER e discussione stand-up. Ciò ha portato alla luce lacune nella prima modellazione della base di dati portando così oggi ad un diagramma migliore. Per farlo ci siamo affidati anche al reverse engineering sui dati CSV forniti dal professore per capire cosa mancasse. introdotti anche attributi in vista di query extra (no spoiler). Traduzione in schema relazione completata. Analisi della terza forma normale ancora mancante.
